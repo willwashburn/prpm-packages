@@ -1,0 +1,17 @@
+{
+  "name": "@willwashburn/prpm-packages",
+  "author": "Will Washburn",
+  "license": "MIT",
+  "packages": [
+    {
+      "name": "removing-ai-slop",
+      "repository": "https://github.com/willwashburn/prpm-packages",
+      "version": "1.0.0",
+      "description": "Use when cleaning up AI-generated code on a branch. Identifies and removes unnecessary comments, defensive checks, type casts, and style inconsistencies that don't match the codebase",
+      "format": "claude",
+      "subtype": "skill",
+      "tags": ["slop", "ai-slop", "code-quality", "refactoring", "ai-cleanup", "vibe cleanup", "vibes"],
+      "files": [".claude/skills/removing-ai-slop/SKILL.md"]
+    }
+  ]
+}
